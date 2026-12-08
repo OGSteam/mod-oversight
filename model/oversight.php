@@ -61,7 +61,7 @@ function getAllSurveillance()
 function getMySurveillance()
 {
     global $db, $user_data;
-    $user_id = $user_data["user_id"];
+    $user_id = $user_data["id"];
     $result = $db->sql_query("SELECT player_id FROM " . TABLE_OVERSIGHT_PLAYERS . " WHERE  `sender_id`=" . $user_id);
     $tRetour = array();
 
@@ -107,7 +107,7 @@ function getListOgspyUsers()
 function addSurveillance($player)
 {
     global $db, $user_data;
-    $user_id = $user_data["user_id"];
+    $user_id = $user_data["id"];
 
     $query = "REPLACE INTO " . TABLE_OVERSIGHT_PLAYERS;
     $query .= " SET ";
@@ -123,7 +123,7 @@ function addSurveillance($player)
 function delSurveillance($player)
 {
     global $db, $user_data;
-    $user_id = $user_data["user_id"];
+    $user_id = $user_data["id"];
 
     $query = "DELETE ";
     $query .= "FROM " . TABLE_OVERSIGHT_PLAYERS;
@@ -176,7 +176,7 @@ function getALLInsert($player_id,$limit = 10000000,$since=1500000000 , $weekday=
 function getMyInsert($player_id,$limit = 10000000,$since=1500000000 , $weekday=-1)
 {
     global  $user_data;
-    $user_id = $user_data["user_id"];
+    $user_id = $user_data["id"];
 
     $player = " WHERE  `sender_id`=" . $user_id ." ";
     if ($player_id!=0)
