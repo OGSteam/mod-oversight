@@ -10,7 +10,7 @@ if (!defined('IN_SPYOGAME')) die("Hacking attempt"); ?>
                 </a>
             </small>
         <?php else : ?>
-            [<?php echo $user_data["user_name"]; ?>]
+            [<?php echo $user_data["name"]; ?>]
             <small>
                 <a href="index.php?action=oversight&page=insert&all&player_id=<?php echo $data["player_id"]; ?>">
                     Insertions alliance
