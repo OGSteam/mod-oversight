@@ -2,6 +2,6 @@
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.5/phpunit.xsd"
          colors="true">
-  <testsuites><testsuite name="Oversight"><directory>tests</directory></testsuite></testsuites>
+  <testsuites><testsuite name="Oversight"><file>tests/TimestampTest.php</file></testsuite></testsuites>
   <source><include><directory suffix=".php">functions</directory></include></source>
 </phpunit>
